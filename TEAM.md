@@ -28,6 +28,6 @@
 
 ### DoThiThanhBinh-2A202603709
 
-- **Công việc đã làm:** *(Bình cập nhật sau khi hoàn thành phần việc)*
-- **Minh chứng:** …
-- **Điều đã học:** …
+- **Công việc đã làm:** Hoàn thiện bảng quét 5 vùng, triệu chứng, bằng chứng và nguyên nhân gốc `A1`, `A2`, và 4 chỉ số cấp workflow `M3`–`M6`. Có dùng Claude để đọc bài Day 17, 19, 25 và soạn nháp.
+- **Minh chứng:** Mục 2, cột triệu chứng và bằng chứng ở Mục 3, dòng `M3`–`M6` ở Mục 6 trong [dashboard-v2.md](report/dashboard-v2.md).
+- **Điều đã học:** (bạn tự viết 1–2 câu)
