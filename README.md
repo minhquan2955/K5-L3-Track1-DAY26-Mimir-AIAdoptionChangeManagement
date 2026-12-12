@@ -44,6 +44,8 @@ Sau buổi này, bạn làm được bốn việc:
 
 ## Trước khi nộp
 
+Bài làm nhóm Mimir gồm [Dashboard Hành Động v2](report/dashboard-v2.md) và [memo quyết định](report/decision-memo.md).
+
 Repo đề bài: `K5-L3-Track1-Day26-AIAdoptionChangeManagement`.
 
 **Hạn nộp: 23:59 ngày làm lab (UTC+7).** Nhóm trưởng gửi một link fork tại mục nộp bài Day26 trên LMS.
