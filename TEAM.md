@@ -30,4 +30,8 @@
 
 - **Công việc đã làm:** Hoàn thiện bảng quét 5 vùng, triệu chứng, bằng chứng và nguyên nhân gốc `A1`, `A2`, và 4 chỉ số cấp workflow `M3`–`M6`. Có dùng Claude để đọc bài Day 17, 19, 25 và soạn nháp.
 - **Minh chứng:** Mục 2, cột triệu chứng và bằng chứng ở Mục 3, dòng `M3`–`M6` ở Mục 6 trong [dashboard-v2.md](report/dashboard-v2.md).
+<<<<<<< HEAD
 - **Điều đã học:** Ba lượt thử với lỗi cài sẵn giúp xác định chỗ cần kiểm tra kỹ hơn ở bước chốt hạn, còn tần suất lỗi trong công việc thật cần được đo riêng. Khi so sánh luồng làm tay với luồng có AI, cần đo cả thời gian chốt và tỷ lệ bảng phải đính chính để biết việc chốt nhanh hơn có làm tăng công sửa sau đó hay không.
+=======
+- **Điều đã học:** Tester chọn bản C vì tiện chưa có nghĩa là họ kiểm tra đúng: cả 3 phiếu đều không ghi nhận ai bắt được hạn Slide sai. Tôi rút ra cần đo xem họ có mở nguồn và sửa hạn trước khi chốt không, thay vì chỉ hỏi thích bản nào; khi điều phối cũng không nên giải thích cơ chế trước lúc tester tự thử.
+>>>>>>> b0c6a45 (docs(day26): add Binh learning note)
